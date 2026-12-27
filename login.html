@@ -29,13 +29,12 @@
     <div id="status" class="status"></div>
     
     <div class="info">
-        CHAVE ATIVA: Q9HM 7Z2K L4VT N8RJ P3WY D6AE BZQ5 X1TC
-    </div>
+        CHAVE ATIVA: SUA_CHAVE_AQUI</div>
 </div>
 
 <script>
     // CHAVE ATUALIZADA (Sempre em Maiúsculas e sem espaços)
-    const secretBase32 = "Q9HM7Z2KL4VTN8RJP3WYD6AEBZQ5X1TC"; 
+    const secretBase32 = "SUA_CHAVE_AQUI"; 
 
     function base32tohex(base32) {
         let base32chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
@@ -71,7 +70,7 @@
         const status = document.getElementById('status');
         
         // 1. Verifica Senha Mestra
-        if(senha !== "admin") {
+        if(senha !== "SUA_SENHA_AQUI") {
             status.innerText = "❌ SENHA INCORRETA";
             status.style.color = "#ff4444";
             return;
